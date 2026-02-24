@@ -1,0 +1,20 @@
+{
+  "name": "e-commerce",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "sass ./sass/style.scss style.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gisxregime/kmrs.git"
+  },
+  "author": "Diana Grace Cinco",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gisxregime/kmrs/issues"
+  },
+  "homepage": "https://github.com/gisxregime/kmrs#readme"
+}

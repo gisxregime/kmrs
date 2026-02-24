@@ -1,0 +1,20 @@
+/* Special Price Section Template */
+
+#special-price {
+
+  #special-price img {
+      height: 200px;
+      object-fit: contain;
+      width: 100%;
+  }
+  .grid-item {
+    padding: 0 !important;
+
+    .item {
+      border: 1px solid #dee2e6;
+      padding: 1rem;
+      height: 100%;
+    }
+  }
+
+}
